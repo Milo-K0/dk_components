@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+dist/
+.vscode/
+.idea/
+.env
+*.log
+packages/*/dist/

@@ -1,0 +1,25 @@
+{
+  "name": "dk_components",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "module": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite examples"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@dk_components/components": "workspace:*",
+    "@dk_components/examples": "workspace:*",
+    "@dk_components/theme-chalk": "workspace:*",
+    "@dk_components/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.0.10"
+  }
+}
